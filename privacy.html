@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности · Личный капитал</title>
+<meta name="description" content="Личный капитал — информация о приложении для личного учёта денежных средств и синхронизации.">
+<style>*{box-sizing:border-box}html{background:#f2f5f2;color:#14251e}body{margin:0;font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#14563e;text-underline-offset:.2em}a:focus-visible{outline:3px solid #1e7657;outline-offset:3px}header{background:#173d30;color:#fff;padding:1.15rem max(1.15rem,calc((100vw - 940px)/2));display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header a{color:#fff;text-decoration:none}.brand{font-weight:750;letter-spacing:-.02em}nav{display:flex;gap:.45rem 1.15rem;flex-wrap:wrap}nav a{font-size:.92em}nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}main{max-width:940px;margin:2.5rem auto;padding:0 1.15rem}article{background:#fff;border:1px solid #d6e0d9;border-radius:20px;padding:clamp(1.15rem,4vw,2.6rem);box-shadow:0 7px 28px #173d300b}h1,h2{line-height:1.22;letter-spacing:-.025em}h1{font-size:clamp(2rem,4.5vw,3rem);margin:.35em 0 .45em}h2{font-size:1.35rem;margin:1.7em 0 .45em}p{margin:.65em 0}ul{padding-left:1.35em}li{margin:.4em 0}.lead{font-size:1.15em;color:#3a4f45}.tag{display:inline-block;font-size:.81rem;font-weight:700;letter-spacing:.025em;background:#dceee4;color:#204e3a;padding:.25rem .74rem;border-radius:99px}.note{border-left:4px solid #4f856c;background:#eef5ef;padding:.8rem 1rem;margin:1.2rem 0;border-radius:0 9px 9px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem;margin:1.25rem 0}.card{padding:1rem;border-radius:12px;background:#f3f6f3;border:1px solid #e1e9e1}.card strong{display:block;color:#193e30}.card p{margin:.35rem 0 0}.muted{color:#53655c}footer{max-width:940px;margin:0 auto 2rem;padding:0 1.15rem;font-size:.9em;color:#53655c}footer a{color:inherit}@media(max-width:540px){main{margin:1rem auto}.brand{font-size:1.1em}header{display:block}nav{margin-top:.55rem}article{border-radius:14px}}</style>
+</head>
+<body><header><a class="brand" href="index.html">Личный капитал</a><nav aria-label="Разделы сайта"><a href="index.html">О приложении</a><a href="privacy.html" aria-current="page">Конфиденциальность</a><a href="terms.html">Условия</a></nav></header>
+<main><article><span class="tag">Информация о данных</span>
+<h1>Политика конфиденциальности</h1>
+<p class="lead">Эта политика относится к приложениям «Личный капитал» для Windows и Android и их функции синхронизации с Google Drive.</p>
+<h2>Какие данные используются</h2>
+<ul>
+<li>Введённые вами записи о доходах, расходах и другие данные книги.</li>
+<li>Для определения выбранного Google-аккаунта приложение получает его уникальный идентификатор Google Drive (<code>permissionId</code>), а при наличии — имя или адрес электронной почты из сведений об аккаунте. Они нужны для отделения книг и отображения выбранного аккаунта.</li>
+<li>Для синхронизации запрашивается разрешение Google Drive <code>drive.appdata</code>. Приложение не запрашивает доступ ко всем обычным файлам Drive, Google Таблицам, почте или контактам.</li>
+</ul>
+<h2>Хранение и синхронизация</h2>
+<p>Записи на устройстве сохраняются в зашифрованном локальном хранилище. Токены доступа остаются в нативной части приложения; для защиты сохраняемых секретов используются локальные системные средства, включая Windows DPAPI и Android Keystore.</p>
+<p>При включённой синхронизации приложения напрямую обмениваются с Google Drive JSON-данными в области <code>appDataFolder</code>, выделенной для приложения в вашей учётной записи Google. Передача выполняется по HTTPS. Облачные JSON-данные не защищены дополнительным сквозным шифрованием приложения (E2EE).</p>
+<p>Разработчик не использует собственный сервер для хранения финансовой книги, стороннюю аналитику или отслеживание. Записи не продаются и не передаются третьим лицам, за исключением обработки Google, необходимой для выбранной вами синхронизации. Google обрабатывает данные в соответствии со своими правилами.</p>
+<p>Использование сведений, полученных через Google API, ограничено функциями приложения и соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy">политике использования данных Google API Services</a>, включая требования Limited Use.</p>
+<h2>Удаление и управление доступом</h2>
+<p>Запись можно удалить в приложении. При синхронизации удаление отражается в книге; журнал синхронизации может сохранять технические события и историю предыдущих версий.</p>
+<p>Отменить предоставленный доступ можно в <a href="https://myaccount.google.com/connections">настройках связей вашего Google-аккаунта</a>. Отзыв доступа прекращает синхронизацию и сам по себе не является гарантией полного удаления хранившихся данных.</p>
+<p>Удаление установленного приложения с компьютера или телефона само по себе не удаляет облачные записи. Для удаления облачных данных используйте доступные средства управления данными приложений в Google Drive. Google также может удалить область приложения при её удалении в Drive. Действия с облачными данными могут затронуть все подключённые устройства.</p>
+<h2>Информационный сайт и поддержка</h2>
+<p>На этом сайте нет регистрации, входа, форм для финансовых данных, сторонних скриптов или трекеров. Платформа хостинга может обрабатывать технические данные по собственным правилам.</p>
+<p>По вопросам о данных и их удалении обращайтесь по адресу поддержки, указанному на экране разрешений Google для «Личный капитал».</p></article></main>
+<footer>Личный капитал · <a href="privacy.html">Политика конфиденциальности</a> · <a href="terms.html">Условия использования</a></footer>
+</body></html>
